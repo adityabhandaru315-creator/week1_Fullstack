@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lantern – Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <h1>Lantern</h1>
+      <p>Free study resources for every student</p>
+    </div>
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#materials">Study materials</a></li>
+        <li><a href="#media">Watch &amp; listen</a></li>
+        <li><a href="#tips">Study tips</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Find the right resource for tonight’s study session</h2>
+      <p>Lantern collects courses, notes, videos and audio guides in one place, organised by subject and level.</p>
+      <a class="button" href="#courses">Browse courses</a>
+    </div>
+    <figure class="hero-figure">
+      <img src="images/hero.svg" alt="Illustration of a laptop showing code on screen">
+      <figcaption>Every course on Lantern includes hands-on practice.</figcaption>
+    </figure>
+  </section>
+
+  <div class="layout">
+    <main>
+
+      <section id="courses">
+        <h2>Featured courses</h2>
+        <div class="card-grid">
+          <article class="card">
+            <img src="images/web.svg" alt="Browser window with code brackets">
+            <h3>Web Basics</h3>
+            <p>Build your first pages with HTML and CSS.</p>
+            <a href="#">View course</a>
+          </article>
+          <article class="card">
+            <img src="images/math.svg" alt="Plus, minus and multiplication symbols">
+            <h3>Math Foundations</h3>
+            <p>Algebra, functions and problem-solving methods.</p>
+            <a href="#">View course</a>
+          </article>
+          <article class="card">
+            <img src="images/science.svg" alt="Laboratory flask">
+            <h3>Science Lab Skills</h3>
+            <p>Run safe experiments and write clear lab reports.</p>
+            <a href="#">View course</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="materials">
+        <h2>Study materials</h2>
+        <article class="material">
+          <img src="images/library.svg" alt="Stack of books on a shelf">
+          <div>
+            <h3>Notes and cheat sheets</h3>
+            <p>Short, printable summaries written by senior students and reviewed by teachers.</p>
+            <ul>
+              <li><a href="#">HTML tags quick reference</a></li>
+              <li><a href="#">Algebra formulas on one page</a></li>
+              <li><a href="#">Lab report template</a></li>
+              <li><a href="#">Exam revision checklist</a></li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <section id="media">
+        <h2>Watch and listen</h2>
+        <div class="media-row">
+          <figure>
+            <video controls width="640" poster="images/hero.svg">
+              <source src="media/intro.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <figcaption>Video: a short welcome to Lantern.</figcaption>
+          </figure>
+          <figure>
+            <audio controls>
+              <source src="media/study-tones.wav" type="audio/wav">
+              Your browser does not support the audio element.
+            </audio>
+            <figcaption>Audio: calm tones to start a focus session.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="tips">
+        <h2>Study tips</h2>
+        <ol class="tips">
+          <li>Study in 25-minute blocks, then rest for five minutes.</li>
+          <li>Test yourself instead of re-reading.</li>
+          <li>Review new notes within 24 hours.</li>
+        </ol>
+      </section>
+
+    </main>
+
+    <aside>
+      <section class="panel">
+        <h2>Announcements</h2>
+        <ul>
+          <li><strong>Dec 8:</strong> Midterm revision sessions open.</li>
+          <li><strong>Dec 15:</strong> New Science Lab Skills module.</li>
+          <li><strong>Dec 20:</strong> Library closes for the break.</li>
+        </ul>
+      </section>
+      <section class="panel">
+        <h2>Useful links</h2>
+        <ul>
+          <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a></li>
+          <li><a href="https://www.khanacademy.org/" target="_blank" rel="noopener">Khan Academy</a></li>
+          <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener">W3Schools</a></li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+
+  <footer id="contact" class="site-footer">
+    <section>
+      <h2>Lantern</h2>
+      <p>A learning resource platform built for the Week 1 workshop.</p>
+    </section>
+    <section>
+      <h2>Explore</h2>
+      <ul>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#materials">Study materials</a></li>
+        <li><a href="#media">Watch &amp; listen</a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Contact</h2>
+      <p>help@lantern.example<br>Kathmandu, Nepal</p>
+    </section>
+    <p class="copyright">© 2026 Lantern. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
